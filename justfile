@@ -30,6 +30,20 @@ pgdump db_name:
     pg_dump -U postgres -d {{db_name}} --file=/tmp/pgdump --format=c --quote-all-identifiers --verbose
     kubectl cp $pod_name:/tmp/pgdump ./{{db_name}}_pgdump
 
+talos-controlpane-config:
+    talosctl gen config fog  https://192.168.1.43:6443 \
+         --with-secrets talos/secrets.yaml \
+         --config-patch @talos/machine_patch.yaml \
+         --config-patch-control-plane @talos/cluster_patch.yaml -f
+
+talos-worker-config:
+    talosctl gen config fog  https://192.168.1.43:6443 \
+         --with-secrets talos/secrets.yaml \
+         --config-patch @talos/machine_patch.yaml \
+         --config-patch-control-plane @talos/cluster_patch.yaml \
+         --config-patch-control-plane @talos/remove_node_label_patch.yaml \
+         --config-patch-worker @talos/framework_patch.yaml -f
+
 talos-upgrade VERSION NODE:
     talosctl upgrade  \
       --image factory.talos.dev/metal-installer/376567988ad370138ad8b2698212367b8edcb69b5fd68c80be1f2ec7d603b4ba:{{VERSION}} \
