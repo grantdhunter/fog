@@ -13,6 +13,14 @@ instances:
         # the operator's own sizing logic use; a CFS limit here only throttles
         # autovacuum and checkpointing without changing pod placement.
         memory: 1Gi
+    affinity:
+      podAntiAffinity:
+        requiredDuringSchedulingIgnoredDuringExecution:
+          - topologyKey: kubernetes.io/hostname
+            labelSelector:
+              matchLabels:
+                postgres-operator.crunchydata.com/cluster: postgres
+                postgres-operator.crunchydata.com/instance-set: instance1        
     dataVolumeClaimSpec:
       accessModes:
       - "ReadWriteOnce"

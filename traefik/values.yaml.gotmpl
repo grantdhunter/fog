@@ -22,16 +22,14 @@ podDisruptionBudget:
 
 affinity:
   podAntiAffinity:
-    preferredDuringSchedulingIgnoredDuringExecution:
-      - weight: 100
+    requiredDuringSchedulingIgnoredDuringExecution:
+      - topologyKey: kubernetes.io/hostname
         podAffinityTerm:
           labelSelector:
             matchExpressions:
-              - key: app.kubernetes.io/name
-                operator: In
-                values:
-                  - traefik
-          topologyKey: kubernetes.io/hostname
+              app.kubernetes.io/name: traefik
+
+        
     
 additionalArguments:
  - "--api.basePath=/fog/traefik"
