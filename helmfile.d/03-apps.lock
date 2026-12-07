@@ -30,5 +30,5 @@ dependencies:
   - name: static-site
     repository: git+https://github.com/cfpb/static-site@charts?ref=main
     version: 0.1.1
-digest: sha256:9a4e6d52bb1a9b91295f533fc8b129c72253ee74b611eb2441c5f8d04fd76d30
-generated: "2026-11-24T13:06:16.271429082-06:00"
+digest: sha256:04f35ad9e32b14f636fb326af29f97d5fa8fa5bca6c16be3f2396d6c677750a5
+generated: "2026-12-07T09:19:24.29517588-06:00"

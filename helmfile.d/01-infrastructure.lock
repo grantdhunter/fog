@@ -20,9 +20,9 @@ dependencies:
     version: v1.20.2
   - name: tailscale-operator
     repository: https://pkgs.tailscale.com/helmcharts
-    version: 1.104.7
+    version: 1.106.4
   - name: traefik
     repository: https://traefik.github.io/charts
-    version: 43.0.0
-digest: sha256:ccf20bb5bc510ab0df77e25e68ff6d6e34a7f2974ae21db9c8433ca0892f24c8
-generated: "2026-11-24T13:06:10.454268081-06:00"
+    version: 43.1.0
+digest: sha256:b774184b2de025fd6fbcd5cb4849535f8d6b5d47968afd08c19b0f505748103d
+generated: "2026-12-07T09:19:18.798011667-06:00"
