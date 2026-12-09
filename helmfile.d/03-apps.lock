@@ -23,12 +23,12 @@ dependencies:
     version: 0.1.0
   - name: matrix-synapse
     repository: https://ananace.gitlab.io/charts
-    version: 3.12.43
+    version: 3.12.45
   - name: silverbullet
     repository: git+https://git.incngrnt.ca/grant/charts@charts?ref=main
     version: 0.1.0
   - name: static-site
     repository: git+https://github.com/cfpb/static-site@charts?ref=main
     version: 0.1.1
-digest: sha256:04f35ad9e32b14f636fb326af29f97d5fa8fa5bca6c16be3f2396d6c677750a5
-generated: "2026-12-07T09:19:24.29517588-06:00"
+digest: sha256:5c4415ecac7e50ad0523fc1d12e24e98d69d62dc8ff9fc00d9420becfbdff24d
+generated: "2026-12-09T16:43:21.843637865-06:00"

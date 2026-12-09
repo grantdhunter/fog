@@ -12,5 +12,5 @@ dependencies:
   - name: postgrescluster
     repository: git+https://github.com/grantdhunter/postgres-operator@helm?ref=main
     version: 5.7.4
-digest: sha256:228d2ced863e1b68c8f7d6dc64edef1b5450dd3b9735ffd28714789d3c6b7ff3
-generated: "2026-12-07T09:19:18.906791721-06:00"
+digest: sha256:4ea630c9ad91403e1de0c2a8a52b417a8ad7cd2794788d6c6007754c9dbfe330
+generated: "2026-12-09T16:43:19.821146981-06:00"
